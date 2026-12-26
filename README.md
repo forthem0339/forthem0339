@@ -77,7 +77,7 @@
 
 | ╱ **LAST UPDATE REPOSITORY** | ╱ **NOTICE** |
 | :-- | :-- |
-| <sub>26 - DEC - 2026</sub><br>**[EASYBUNPOU](https://github.com/forthem0339/EasyBunpou)** | <sub>23 - SEP - 2026</sub><br><sub>CURRENTLY STUDYING TO PASS JLPT N3</sub> |
+| <sub>26 - DEC - 2026</sub><br>**[FORTHEM0339.GITHUB.IO](https://github.com/forthem0339/forthem0339.github.io)** | <sub>23 - SEP - 2026</sub><br><sub>CURRENTLY STUDYING TO PASS JLPT N3</sub> |
 | <sub>26 - DEC - 2026</sub><br>**[ANKI-ATTACK](https://github.com/forthem0339/Anki-Attack)** |  |
 
 <!--END_SECTION:recent-repos-->
